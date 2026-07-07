@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MovieApp</string>
+    <string name="no_type">No Type</string>
+    <string name="choose_movies_type">Choose Movies Type</string>
+    <string name="slide_movies">Slide Movies</string>
+    <string name="best_popular_movies">Best popular Movies</string>
+    <string name="latest_movies">latest movies</string>
+    <string name="upload_thumbnail">upload thumbnail</string>
+    <string name="no_thumbnail_selected">No thumbnail selected</string>
+    <string name="upload">upload</string>
+    <string name="image_will_be_displayed_here">Image will be displayed here</string>
+    <string name="Upload" />
+</resources>

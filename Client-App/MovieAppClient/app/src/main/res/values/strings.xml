@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MovieAppClient</string>
+    <string name="tab_layout_for_selecting_different_movie_categories">Tab layout for selecting different movie categories</string>
+    <string name="best_popular_films_and_movies">Best popular Films and Movies</string>
+    <string name="popular_these_week">Popular these Week</string>
+    <string name="tab_layout_for_selecting_action_movie_genres">Tab layout for selecting action movie genres</string>
+    <string name="image_slider_showcasing_popular_films">Image slider showcasing popular films</string>
+    <string name="movies">Movies</string>
+    <string name="movies_des">Movies Des</string>
+    <string name="textview">textView</string>
+    <string name="text">Text</string>
+    <string name="movie">Movies</string>
+    <string name="textview_for_movies">Textview for Movies</string>
+    <string name="movies_picture">movies picture</string>
+</resources>

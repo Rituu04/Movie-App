@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UploadThumbnailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:orientation="vertical"
+        tools:ignore="UselessParent">
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:text="@string/choose_movies_type"
+            android:textColor="@color/colorAccent"
+            android:layout_marginBottom="5dp">
+        </TextView>
+
+        <RadioGroup
+            android:id="@+id/RadioGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/radioNoType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="@string/no_type">
+            </RadioButton>
+
+            <RadioButton
+                android:id="@+id/RadioLatestMovies"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/latest_movies">
+            </RadioButton>
+
+            <RadioButton
+                android:id="@+id/RadioBestPopularMovies"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/best_popular_movies">
+            </RadioButton>
+
+            <RadioButton
+                android:id="@+id/radioSlideMovies"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/slide_movies">
+            </RadioButton>
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="#ffffff">
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:onClick="showimagechooser"
+                android:text="@string/upload_thumbnail">
+
+            </Button>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/no_thumbnail_selected"
+                android:layout_marginStart="10dp"
+                android:gravity="center"
+                android:id="@+id/textNoThumbnailSelected">
+
+            </TextView>
+
+        </LinearLayout>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/upload"
+            android:onClick="uploadfiletofirebase"
+            android:layout_marginTop="10dp"
+            android:id="@+id/ButtonUpload"
+            android:textStyle="bold">
+
+        </Button>
+
+        <ImageView
+            android:layout_marginTop="10dp"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:id="@+id/imageview"
+            android:contentDescription="@string/image_will_be_displayed_here">
+        </ImageView>
+
+    </LinearLayout>
+</RelativeLayout>
+
+
